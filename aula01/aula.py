@@ -8,3 +8,5 @@ if media>=6:
   print("Aluno aprvado")
 else:
   print("aluno reprovado")
+
+print("mudança para  testa")
